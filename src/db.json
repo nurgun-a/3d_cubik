@@ -1,0 +1,313 @@
+{
+  "orders": [
+    {
+      "id": "order-1",
+      "number": 1,
+      "status": "Напечатан, ждет обработки",
+      "customer": "Иванов Иван Иванович",
+      "printerId": "printer-1",
+      "printerName": "Bambu Lab №1",
+      "printTime": "01:23",
+      "createdDate": "01.01.2025, 12:00:00",
+      "responsible": "Оператор 1",
+      "modelName": "Кубик калибровочный.stl",
+      "cost": 12.50,
+      "filamentGrams": 45,
+      "filamentMeters": 15.2,
+      "totalTimeSec": 4980,
+      "settings": {
+        "layerHeight": 0.2,
+        "wallThickness": 0.8,
+        "infillDensity": 20,
+        "infillPattern": "grid",
+        "printSpeed": 60,
+        "extruderTemp": 210,
+        "bedTemp": 60,
+        "supportsEnabled": false,
+        "supportAngle": 45,
+        "adhesionType": "skirt",
+        "voxelMode": false,
+        "voxelSize": 3
+      },
+      "history": [
+        {
+          "id": "log-1",
+          "event": "Заказ создан",
+          "doneBy": "Иванов Иван Иванович",
+          "when": "01.01.2025 12:00:00"
+        },
+        {
+          "id": "log-2",
+          "event": "Отправлено на печать",
+          "doneBy": "Оператор №1",
+          "when": "01.01.2025 12:10:01"
+        },
+        {
+          "id": "log-3",
+          "event": "Печать окончена",
+          "doneBy": "Оператор №1",
+          "when": "01.01.2025 13:33:01"
+        }
+      ]
+    },
+    {
+      "id": "order-2",
+      "number": 2,
+      "status": "Печатается",
+      "customer": "Иванов Иван Иванович",
+      "printerId": "printer-1",
+      "printerName": "Bambu Lab №1",
+      "printTime": "01:23",
+      "createdDate": "01.01.2025, 12:00:00",
+      "responsible": "Оператор 1",
+      "modelName": "Ваза декоративная.stl",
+      "cost": 8.40,
+      "filamentGrams": 32,
+      "filamentMeters": 10.8,
+      "totalTimeSec": 4980,
+      "settings": {
+        "layerHeight": 0.2,
+        "wallThickness": 0.8,
+        "infillDensity": 15,
+        "infillPattern": "gyroid",
+        "printSpeed": 50,
+        "extruderTemp": 200,
+        "bedTemp": 60,
+        "supportsEnabled": false,
+        "supportAngle": 45,
+        "adhesionType": "brim",
+        "voxelMode": false,
+        "voxelSize": 3
+      },
+      "history": [
+        {
+          "id": "log-4",
+          "event": "Заказ создан",
+          "doneBy": "Иванов Иван Иванович",
+          "when": "01.01.2025 12:00:00"
+        },
+        {
+          "id": "log-5",
+          "event": "Отправлено на печать",
+          "doneBy": "Оператор №1",
+          "when": "01.01.2025 12:05:12"
+        }
+      ]
+    },
+    {
+      "id": "order-3",
+      "number": 3,
+      "status": "Печатается",
+      "customer": "Иванов Иван Иванович",
+      "printerId": "printer-1",
+      "printerName": "Bambu Lab №1",
+      "printTime": "01:23",
+      "createdDate": "01.01.2025, 12:00:00",
+      "responsible": "Оператор 1",
+      "modelName": "Держатель кабеля.stl",
+      "cost": 5.10,
+      "filamentGrams": 18,
+      "filamentMeters": 6.1,
+      "totalTimeSec": 4980,
+      "settings": {
+        "layerHeight": 0.2,
+        "wallThickness": 0.8,
+        "infillDensity": 25,
+        "infillPattern": "honeycomb",
+        "printSpeed": 60,
+        "extruderTemp": 215,
+        "bedTemp": 65,
+        "supportsEnabled": true,
+        "supportAngle": 50,
+        "adhesionType": "none",
+        "voxelMode": false,
+        "voxelSize": 3
+      },
+      "history": [
+        {
+          "id": "log-6",
+          "event": "Заказ создан",
+          "doneBy": "Иванов Иван Иванович",
+          "when": "01.01.2025 12:00:00"
+        },
+        {
+          "id": "log-7",
+          "event": "Отправлено на печать",
+          "doneBy": "Оператор №1",
+          "when": "01.01.2025 12:07:34"
+        }
+      ]
+    },
+    {
+      "id": "order-4",
+      "number": 4,
+      "status": "Новый",
+      "customer": "Иванов Иван Иванович",
+      "printerId": null,
+      "printerName": null,
+      "printTime": "--:--",
+      "createdDate": "01.01.2025, 12:00:00",
+      "responsible": "Не назначен",
+      "modelName": "Кронштейн.stl",
+      "cost": 18.20,
+      "filamentGrams": 65,
+      "filamentMeters": 21.9,
+      "totalTimeSec": 0,
+      "settings": {
+        "layerHeight": 0.2,
+        "wallThickness": 1.2,
+        "infillDensity": 40,
+        "infillPattern": "triangles",
+        "printSpeed": 45,
+        "extruderTemp": 220,
+        "bedTemp": 70,
+        "supportsEnabled": true,
+        "supportAngle": 45,
+        "adhesionType": "raft",
+        "voxelMode": false,
+        "voxelSize": 3
+      },
+      "history": [
+        {
+          "id": "log-8",
+          "event": "Заказ создан",
+          "doneBy": "Иванов Иван Иванович",
+          "when": "01.01.2025 12:00:00"
+        }
+      ]
+    }
+  ],
+  "printers": [
+    {
+      "id": "printer-1",
+      "name": "Bambu Lab №1",
+      "currentPlasticId": "plastic-1",
+      "currentPlasticName": "PLA - Синий",
+      "status": "Занят (заказ №2)",
+      "createdDate": "01.01.2025, 12:00:00",
+      "param1": "PEI гладкий",
+      "param2": "0.4 мм",
+      "param3": "Автокалибровка",
+      "param4": "Камера включена"
+    },
+    {
+      "id": "printer-2",
+      "name": "Bambu Lab №2",
+      "currentPlasticId": "plastic-2",
+      "currentPlasticName": "PLA - Белый",
+      "status": "Свободен",
+      "createdDate": "01.01.2025, 12:00:00",
+      "param1": "PEI текстурный",
+      "param2": "0.4 мм",
+      "param3": "Автокалибровка",
+      "param4": "Камера выключена"
+    },
+    {
+      "id": "printer-3",
+      "name": "Bambu Lab №3",
+      "currentPlasticId": "plastic-3",
+      "currentPlasticName": "ABS - Черный",
+      "status": "Свободен",
+      "createdDate": "01.01.2025, 12:00:00",
+      "param1": "Стекло",
+      "param2": "0.6 мм",
+      "param3": "Ручная калибровка",
+      "param4": "Камера включена"
+    }
+  ],
+  "plastics": [
+    {
+      "id": "plastic-1",
+      "type": "PLA",
+      "color": "Синий",
+      "remaining": 10.89,
+      "createdDate": "01.01.2025, 12:00:00",
+      "param1": "eSUN",
+      "param2": "1.75 мм",
+      "param3": "210 °C",
+      "costPerGram": 0.05
+    },
+    {
+      "id": "plastic-2",
+      "type": "PLA",
+      "color": "Белый",
+      "remaining": 7.34,
+      "createdDate": "01.01.2025, 12:00:00",
+      "param1": "FDPlast",
+      "param2": "1.75 мм",
+      "param3": "205 °C",
+      "costPerGram": 0.04
+    },
+    {
+      "id": "plastic-3",
+      "type": "ABS",
+      "color": "Черный",
+      "remaining": 120.00,
+      "createdDate": "01.01.2025, 12:00:00",
+      "param1": "BestFilament",
+      "param2": "1.75 мм",
+      "param3": "240 °C",
+      "costPerGram": 0.06
+    }
+  ],
+  "users": [
+    {
+      "id": "user-1",
+      "name": "Admin",
+      "email": "fidlsnarf@gmail.com",
+      "login": "admin",
+      "lastOnline": "01.01.2025, 12:00:00",
+      "createdDate": "01.01.2025, 12:00:00",
+      "permissions": [
+        { "right": "Активные заказы", "forbidden": false, "readOnly": false, "fullAccess": true },
+        { "right": "История заказов", "forbidden": false, "readOnly": false, "fullAccess": true },
+        { "right": "Принтеры", "forbidden": false, "readOnly": false, "fullAccess": true },
+        { "right": "Пластики", "forbidden": false, "readOnly": false, "fullAccess": true },
+        { "right": "Пользователи", "forbidden": false, "readOnly": false, "fullAccess": true },
+        { "right": "Настройки компании", "forbidden": false, "readOnly": false, "fullAccess": true }
+      ]
+    },
+    {
+      "id": "user-2",
+      "name": "Оператор 1",
+      "email": "operator1@cubik.ru",
+      "login": "operator1",
+      "lastOnline": "01.01.2025, 11:34:12",
+      "createdDate": "01.01.2025, 12:00:00",
+      "permissions": [
+        { "right": "Активные заказы", "forbidden": false, "readOnly": false, "fullAccess": true },
+        { "right": "История заказов", "forbidden": false, "readOnly": true, "fullAccess": false },
+        { "right": "Принтеры", "forbidden": false, "readOnly": false, "fullAccess": true },
+        { "right": "Пластики", "forbidden": false, "readOnly": false, "fullAccess": true },
+        { "right": "Пользователи", "forbidden": true, "readOnly": false, "fullAccess": false },
+        { "right": "Настройки компании", "forbidden": true, "readOnly": false, "fullAccess": false }
+      ]
+    },
+    {
+      "id": "user-3",
+      "name": "Иванов Иван Иванович",
+      "email": "ivanov@gmail.com",
+      "login": "ivanov",
+      "lastOnline": "01.01.2025, 12:00:00",
+      "createdDate": "01.01.2025, 12:00:00",
+      "permissions": [
+        { "right": "Активные заказы", "forbidden": false, "readOnly": true, "fullAccess": false },
+        { "right": "История заказов", "forbidden": false, "readOnly": true, "fullAccess": false },
+        { "right": "Принтеры", "forbidden": true, "readOnly": false, "fullAccess": false },
+        { "right": "Пластики", "forbidden": true, "readOnly": false, "fullAccess": false },
+        { "right": "Пользователи", "forbidden": true, "readOnly": false, "fullAccess": false },
+        { "right": "Настройки компании", "forbidden": true, "readOnly": false, "fullAccess": false }
+      ]
+    }
+  ],
+  "companySettings": {
+    "name": "3D Cubik Print",
+    "param1": "Москва, ул. Ленина, д. 1",
+    "param2": "НДС 20%"
+  },
+  "profileSettings": {
+    "name": "Admin",
+    "email": "fidlsnarf@gmail.com",
+    "login": "admin"
+  }
+}

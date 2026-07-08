@@ -1,0 +1,6 @@
+{
+  "name": "3D Cubik Slicer",
+  "description": "An interactive 3D Slicer and Voxelizer for 3D printing simulation",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
